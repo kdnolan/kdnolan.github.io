@@ -227,6 +227,11 @@
   .live-btn.ghost { border-color: var(--border-glow); color: var(--text-dim); background: var(--surface-2); }
   .live-btn.ghost:hover { border-color: var(--text-dim); color: var(--text); background: var(--surface-2); transform: translateY(-1px); box-shadow: none; }
 
+  .live-shot { margin: 0 0 4px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: #0a0a0a; }
+  .live-shot img { display: block; width: 100%; height: auto; }
+  .live-shot figcaption { padding: 8px 12px; font-size: 0.68rem; color: var(--text-dim); line-height: 1.5; background: var(--surface-2); border-top: 1px solid var(--border); }
+  .live-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
   :root[data-theme="light"] {
     color-scheme: light;
     --bg: #f6f6f3;
@@ -458,8 +463,8 @@
 
     <h2>Come and play in the SPARK room</h2>
     <p>A big thank you to Katie and Antonia for helping bring the project to life, and congratulations to the students who built the cabinet and filled the arcade with games of their own. Next time you’re in the SPARK room, pick up a controller and give a few of them a go.</p>
+    <figure class="live-shot"><img src="img/sv-arcade2.png" alt="SPARK Arcade cartridge library: a grid of game cartridges labelled with student names and classes" loading="lazy" width="1400" height="860"><figcaption>The SPARK Arcade cartridge wall, one cart per student game</figcaption></figure>
     <div class="live-links">
-      <a class="live-btn" href="https://structurevault.github.io/arcade2.html">Play the SPARK Arcade online</a>
       <a class="live-btn ghost" href="index.html#posts">Back to all articles</a>
     </div>
     <section class="sn-discuss" aria-label="Discuss this on Stacker News">

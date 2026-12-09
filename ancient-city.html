@@ -824,6 +824,11 @@
   .live-btn.ghost { border-color: var(--border-glow); color: var(--text-dim); background: var(--surface-2); }
   .live-btn.ghost:hover { border-color: var(--text-dim); color: var(--text); background: var(--surface-2); transform: translateY(-1px); box-shadow: none; }
 
+  .live-shot { margin: 0 0 4px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: #0a0a0a; }
+  .live-shot img { display: block; width: 100%; height: auto; }
+  .live-shot figcaption { padding: 8px 12px; font-size: 0.68rem; color: var(--text-dim); line-height: 1.5; background: var(--surface-2); border-top: 1px solid var(--border); }
+  .live-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
   /* Artwork strip */
   .art-strip {
     display: grid;
@@ -1036,7 +1041,7 @@
       <div class="plot p5"></div>
       <div class="plot p6"></div>
       <div class="plot p2"></div>
-      <div class="plot hero-plot" style="background-image:url('https://structurevault.github.io/artwork/Izzy%20-%20Ancient%20City.gif')"></div>
+      <div class="plot hero-plot" style="background-image:url('img/artwork/izzy-ancient-city.gif')"></div>
       <div class="plot p1"></div>
       <div class="plot p3"></div>
       <div class="plot p4"></div>
@@ -1102,7 +1107,7 @@
       <span class="step">3D print</span><span class="arrow">→</span>
       <span class="step">the city</span>
     </div>
-    <p class="dim">Structure files are also how builds get stored and shared in <a href="https://structurevault.github.io/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">StructureVault</a>, and the Structure Forge viewer at the bottom of this page lets you open any .mcstructure in your browser and walk around inside it.</p>
+    <p class="dim">Structure files are also how builds get stored and shared in StructureVault, and the Structure Forge viewer, shown at the bottom of this page, opens any .mcstructure in a browser so you can walk around inside it.</p>
     <div class="photo-strip">
       <figure><a href="img/structure-block-3d-export.jpg" target="_blank" rel="noopener"><img src="img/structure-block-3d-export-640.jpg" alt="A structure block set to 3D Export, with the plot’s size and offset" loading="lazy"></a><figcaption>A structure block set to 3D Export, with the plot’s size and offset</figcaption></figure>
     </div>
@@ -1130,8 +1135,8 @@
     <div class="vtag">plot</div>
     <h3>A plot up close</h3>
     <div class="feature-plot">
-      <a class="art-item" href="https://structurevault.github.io/artwork/Izzy%20-%20Ancient%20City.gif" target="_blank" rel="noopener">
-        <div class="mat"><img src="https://structurevault.github.io/artwork/Izzy%20-%20Ancient%20City.gif" alt="Izzy's Ancient City plot, rotating render" loading="lazy"></div>
+      <a class="art-item" href="img/artwork/izzy-ancient-city.gif" target="_blank" rel="noopener">
+        <div class="mat"><img src="img/artwork/izzy-ancient-city.gif" alt="Izzy's Ancient City plot, rotating render" loading="lazy"></div>
         <figcaption>Ancient City · Izzy</figcaption>
       </a>
       <p>This is Izzy's plot, rendered and spinning so you can see it from every side. It's a good example of what a single square can hold: trees, a path, structures on the edges and a heart-shaped pool in the middle. Every plot in the city started like this, as one student's idea on one patch of ground. It also hangs in the <a href="vr-gallery.html" style="color:var(--accent);text-decoration:none">SPARK 360° VR gallery</a>.</p>
@@ -1163,13 +1168,9 @@
   </div>
 
   <div class="live-box">
-    <div class="lb-title">Open a structure yourself</div>
-    <div class="lb-sub">This is Structure Forge, the browser viewer for Minecraft Bedrock structure files. Drop in any .mcstructure and explore it in first-person 3D, the same file format every plot in the Ancient City started as.</div>
-    <iframe class="live-embed" src="https://structurevault.github.io/structure.html" title="Structure Forge, Minecraft structure viewer" loading="lazy" allow="fullscreen; gamepad; xr-spatial-tracking"></iframe>
-    <div class="live-links">
-      <a class="live-btn" href="https://structurevault.github.io/structure.html" target="_blank" rel="noopener">🧱 Open full screen</a>
-      <a class="live-btn ghost" href="https://structurevault.github.io/" target="_blank" rel="noopener">StructureVault</a>
-    </div>
+    <div class="lb-title">Structure Forge</div>
+    <div class="lb-sub">Structure Forge is a browser viewer for Minecraft Bedrock structure files. Drop in any .mcstructure and explore it in first-person 3D, the same file format every plot in the Ancient City started as.</div>
+    <figure class="live-shot"><img src="img/sv-structure.png" alt="Structure Forge home page: Walk Through Your Minecraft Creations, a drop zone for .mcstructure files and example structures" loading="lazy" width="1400" height="860"><figcaption>Structure Forge: drop a file, then walk around inside it</figcaption></figure>
   </div>
 
   <div class="sn-discuss">

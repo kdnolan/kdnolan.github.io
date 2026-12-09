@@ -804,6 +804,11 @@
   .live-btn.ghost { border-color: var(--border-glow); color: var(--text-dim); background: var(--surface-2); }
   .live-btn.ghost:hover { border-color: var(--text-dim); color: var(--text); background: var(--surface-2); transform: translateY(-1px); box-shadow: none; }
 
+  .live-shot { margin: 0 0 4px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: #0a0a0a; }
+  .live-shot img { display: block; width: 100%; height: auto; }
+  .live-shot figcaption { padding: 8px 12px; font-size: 0.68rem; color: var(--text-dim); line-height: 1.5; background: var(--surface-2); border-top: 1px solid var(--border); }
+  .live-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
   /* Artwork strip */
   .art-strip {
     display: grid;
@@ -1099,13 +1104,9 @@
   </div>
 
   <div class="live-box">
-    <div class="lb-title">Watch the network live</div>
-    <div class="lb-sub">This is the live orbital tracker from the classroom big screen, showing the Starlink constellation right now. The network map of the room itself is public too.</div>
-    <iframe class="live-embed" src="https://structurevault.github.io/starlink.html" title="Live Starlink orbital tracker" loading="lazy" allow="fullscreen; gamepad; xr-spatial-tracking"></iframe>
-    <div class="live-links">
-      <a class="live-btn" href="https://structurevault.github.io/starlink.html" target="_blank" rel="noopener">🛰️ Open full screen</a>
-      <a class="live-btn ghost" href="https://structurevault.github.io/network.html" target="_blank" rel="noopener">Network map</a>
-    </div>
+    <div class="lb-title">The tracker on the big screen</div>
+    <div class="lb-sub">This is the orbital tracker that runs on the classroom big screen: thousands of Starlink satellites plotted around the globe, with the Boneo ground site marked and a count of what is in view overhead.</div>
+    <figure class="live-shot"><img src="img/sv-starlink.png" alt="Starlink orbit tracker: a globe covered in red satellite dots, 5,678 objects on orbit, Boneo ground site status" loading="lazy" width="1400" height="860"><figcaption>Starlink // Orbit, the classroom tracker</figcaption></figure>
   </div>
 
   <div class="sn-discuss">

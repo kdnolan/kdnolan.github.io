@@ -804,6 +804,11 @@
   .live-btn.ghost { border-color: var(--border-glow); color: var(--text-dim); background: var(--surface-2); }
   .live-btn.ghost:hover { border-color: var(--text-dim); color: var(--text); background: var(--surface-2); transform: translateY(-1px); box-shadow: none; }
 
+  .live-shot { margin: 0 0 4px; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: #0a0a0a; }
+  .live-shot img { display: block; width: 100%; height: auto; }
+  .live-shot figcaption { padding: 8px 12px; font-size: 0.68rem; color: var(--text-dim); line-height: 1.5; background: var(--surface-2); border-top: 1px solid var(--border); }
+  .live-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
   /* Artwork strip */
   .art-strip {
     display: grid;
@@ -1084,12 +1089,11 @@
   </div>
 
   <div class="live-box">
-    <div class="lb-title">Play the arcade</div>
-    <div class="lb-sub">This is the live cartridge wall, click a cart and play right here. Machine mode is the fullscreen version that runs on the classroom big screen.</div>
-    <iframe class="live-embed" src="https://structurevault.github.io/arcade2.html" title="SPARK Arcade cartridge wall, live" loading="lazy" allow="fullscreen; gamepad; xr-spatial-tracking"></iframe>
-    <div class="live-links">
-      <a class="live-btn" href="https://structurevault.github.io/arcade2.html" target="_blank" rel="noopener">🕹️ Open full screen</a>
-      <a class="live-btn ghost" href="https://structurevault.github.io/arcademachine.html" target="_blank" rel="noopener">Arcade machine mode</a>
+    <div class="lb-title">Inside the arcade</div>
+    <div class="lb-sub">The cartridge wall lists every student game as a cart, searchable by game, name or grade, with over a thousand games published so far. Machine mode is the fullscreen version that runs on the classroom big screen, driven by a controller.</div>
+    <div class="live-shots">
+      <figure class="live-shot"><img src="img/sv-arcade2.png" alt="SPARK Arcade cartridge library: a grid of game cartridges labelled with student names and classes" loading="lazy" width="1400" height="860"><figcaption>The cartridge wall: one cart per student game</figcaption></figure>
+      <figure class="live-shot"><img src="img/sv-arcademachine.png" alt="SPARK Arcade machine mode: a Now Showing grid of games with controller hints along the bottom" loading="lazy" width="1400" height="860"><figcaption>Machine mode on the big screen: D-pad to browse, A to launch</figcaption></figure>
     </div>
   </div>
 
